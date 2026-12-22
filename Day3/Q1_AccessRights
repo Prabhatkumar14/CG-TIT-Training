@@ -1,0 +1,26 @@
+public class AccessRights {
+   public AccessRights() {
+   }
+
+   public static void main(String[] var0) {
+      byte var1 = 5;
+      if ((var1 & 1) != 0) {
+         System.out.println("View: yes");
+      } else {
+         System.out.println("View: No");
+      }
+
+      if ((var1 & 2) != 0) {
+         System.out.println("Edit: Yes");
+      } else {
+         System.out.println("Edit: No");
+      }
+
+      if ((var1 & 4) != 0) {
+         System.out.println("Delete: Yes");
+      } else {
+         System.out.println("Delete: No");
+      }
+
+   }
+}
